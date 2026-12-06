@@ -380,3 +380,7 @@ Bu proje açık kaynaklıdır ve geliştirilmeye açıktır. Hata bildirimleri v
 <div align="center">
     <i>&copy; 2025 Antigravity Mühendislik. Tüm Hakları Saklıdır.</i>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
