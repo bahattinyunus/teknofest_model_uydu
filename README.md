@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-model-uydu-gorev`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -52,7 +56,7 @@ Bu depo, **Teknofest Model Uydu Yarışması** kapsamında geliştirilen, yükse
 Proje, endüstriyel standartlara uygun, modüler bir dizin yapısına sahiptir.
 
 ```text
-teknofest_model_uydu/
+teknofest-model-uydu-gorev/
 ├── assets/                 # Görsel materyaller (Banner, Logo vb.)
 ├── docs/                   # Teknik raporlar ve kullanım kılavuzları
 ├── hardware/               # Elektronik ve Mekanik tasarım dosyaları
